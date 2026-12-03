@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/hassio-addons/base/amd64:21.0.10
+ARG BUILD_FROM=ghcr.io/hassio-addons/base/amd64:21.1.1
 # hadolint ignore=DL3006
 FROM ${BUILD_FROM}
 
@@ -7,10 +7,10 @@ SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
 # Setup base
 ARG BUILD_ARCH=amd64
-ARG PORTAINER_VERSION="2.39.8"
+ARG PORTAINER_VERSION="2.39.9"
 RUN \
     apk add --no-cache \
-        nginx=1.30.6-r0 \
+        nginx=1.30.8-r1 \
     \
     && if [ "${BUILD_ARCH}" = "aarch64" ]; then ARCH="arm64"; fi \
     && if [ "${BUILD_ARCH}" = "amd64" ]; then ARCH="amd64"; fi \
@@ -27,9 +27,7 @@ HEALTHCHECK --start-period=30s --start-interval=5s --interval=30s \
 
 # Environment variables
 ENV \
-    # App log format
-    LOG_FORMAT="{TIMESTAMP} {LEVEL}: {MESSAGE}" \
-    LOG_TIMESTAMP="%Y/%m/%d %H:%M:%S"
+    LOG_FORMAT="{LEVEL}: {MESSAGE}"
 
 # Build arguments
 ARG BUILD_ARCH

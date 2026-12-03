@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.7.5 (forked)
+
+- Update portainer/portainer to v2.39.9
+- Update App base image to v21.1.1
+- Show timestamps in app logs by default
+
 ## 2.7.4 (forked)
 
 - Update App base image to v21.0.10
