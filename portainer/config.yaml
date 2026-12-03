@@ -1,6 +1,6 @@
 ---
 name: Portainer
-version: 2.7.4
+version: 2.7.5
 slug: portainer
 description: Manage your Docker environment with ease
 url: https://github.com/lmagyar/homeassistant-addon-portainer
