@@ -1,5 +1,10 @@
 # Changelog
 
+## vNext (forked)
+
+- Update App base image to v22
+- Bump Alpine to v3.25
+
 ## 2.7.5 (forked)
 
 - Update portainer/portainer to v2.39.9
